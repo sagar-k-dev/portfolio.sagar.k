@@ -166,7 +166,7 @@ class _HomeViewState extends State<HomeView> {
                         border: Border.all(color: ColorsValue.primaryColor),
                       ),
                       child: Text(
-                        'Frontend Developer',
+                        'Application Developer',
                         style: Styles.white10.copyWith(
                           color: ColorsValue.primaryColor,
                           fontWeight: FontWeight.w600,
