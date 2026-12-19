@@ -86,6 +86,3 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 Sagar K - sagarkdev7@gmail.com
 Project Link: https://github.com/sagar-k-dev/portfolio.sagar.k
-
-## Direct Deployment
-./deploy.sh
